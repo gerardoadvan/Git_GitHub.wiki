@@ -1,3 +1,3 @@
-# Bienvenido al wiki del repositorio del Curso de Git y GitHub.
+# Bienvenido a la Wiki del Curso de Git y GitHub.
 
 Espero te este gustando el curso :)
